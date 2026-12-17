@@ -3,8 +3,8 @@
 
   <title>Media Hoarder Blog Posts</title>
   <link href="https://media.hoarder.software/blog/"/>
-  <updated>2026-09-08T16:39:21.678Z</updated>
-  <id>urn:uuid:faaafbb8-7a0b-4b1c-846b-7b88bb932806</id>
+  <updated>2026-12-17T18:17:32.400Z</updated>
+  <id>urn:uuid:e8e71a02-2de2-45f5-a169-30174f495a1d</id>
 
   <entry>
     <title>2nd Birthday - TV Series Support</title>
@@ -12,7 +12,7 @@
       <name>Jörg 'MK2k' Sonntag</name>
     </author>
     <link href="https://media.hoarder.software/blog/2nd-birthday-tv-series-support"/>
-    <id>urn:uuid:96902384-b76d-444c-baef-c76cb0b9ef87</id>
+    <id>urn:uuid:d56b0045-5bfc-4dc9-b8ed-c53faca9d573</id>
     <published>2024-09-23T00:00:00Z</published>
     <updated>2024-09-23T00:00:00Z</updated>
     <summary>It's the 2nd birthday of Media Hoarder and a good time to introduce TV series support.</summary>
@@ -24,7 +24,7 @@
       <name>Jörg 'MK2k' Sonntag</name>
     </author>
     <link href="https://media.hoarder.software/blog/ai-recommendations-with-chatgpt"/>
-    <id>urn:uuid:80703c87-0aad-4955-9baf-522197cb156b</id>
+    <id>urn:uuid:fe6eb9b6-02c8-413d-bde4-dd9d522bc3ed</id>
     <published>2022-12-29T00:00:00Z</published>
     <updated>2022-12-29T00:00:00Z</updated>
     <summary>ChatGPT - a stunning artificial intelligence chatbot knows one or two things about movies, it's time to harness this technology ;)</summary>
@@ -36,7 +36,7 @@
       <name>Jörg 'MK2k' Sonntag</name>
     </author>
     <link href="https://media.hoarder.software/blog/why-media-hoarder"/>
-    <id>urn:uuid:fec742b5-3cc5-4723-8d34-a81769e1c269</id>
+    <id>urn:uuid:66e6fc8b-3c7b-44db-8db1-41eb072fef37</id>
     <published>2022-09-23T00:00:00Z</published>
     <updated>2022-09-23T00:00:00Z</updated>
     <summary>Join me in a discussion about the motivation behind creating a new media center app.</summary>
